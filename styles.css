@@ -1,0 +1,51 @@
+body {
+  font-family: "Orbitron", serif;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+#brand {
+  width: 150px;
+}
+
+.hero {
+  color: #8796c7;
+  text-align: center;
+  background-image: url("./images/universe.webp");
+  background-size: cover;
+  padding: 10px 0 40px 0;
+  height: fit-content;
+}
+
+.hero > h1{
+    text-shadow: 0px 0px 4px #3b313e;
+}
+
+.apply-btn {
+  padding: 6px 12px;
+  background-color: #fbfbff;
+  color: #42517b;
+  font-weight: 800;
+  border: none;
+  border-radius: 2px;
+  font-family: "Orbitron", sans-serif;
+}
+
+.apply-btn:hover {
+  cursor: pointer;
+  background-color: #42517b;
+  color: #fbfbff;
+}
+
+.underline {
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  text-decoration-thickness: 4px;
+  text-decoration-color: #fbfbff;
+}
+
+.footer {
+  text-align: center;
+  color: #3b313e;
+}
